@@ -1,0 +1,12 @@
+batch_size: 32
+cu_num: '0'
+decay_epoch:
+- 50
+- 100
+device: gpu
+epoch: 150
+lr: 0.01
+model: resnet50
+pretrain: true
+seed: 42
+w_decay: 0.0001
